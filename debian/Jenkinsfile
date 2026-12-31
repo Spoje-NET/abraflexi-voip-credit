@@ -5,10 +5,10 @@
 String[] distributions = [
 			'debian:bookworm',
 			'debian:trixie',
-			'debian:forky',
+			// 'debian:forky',    // php-spojenet-ipex-b2b not installable, vitex#433
 			'ubuntu:jammy',
 			'ubuntu:noble',
-			'ubuntu:resolute',
+			// 'ubuntu:resolute',    // php-spojenet-ipex-b2b not installable, vitex#433
 ]
 
 String vendor = 'vitexsoftware'
