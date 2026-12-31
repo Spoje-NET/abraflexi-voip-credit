@@ -5,12 +5,10 @@
 String[] distributions = [
 			'debian:bookworm',
 			'debian:trixie',
-			// 'debian:forky', // Disabled: Forky is still unstable/research-only.
-			//                 // The full Debian package ecosystem is not yet available for Forky.
-			//                 // Re-enable once the stack builds cleanly for Forky.
+			'debian:forky',
 			'ubuntu:jammy',
 			'ubuntu:noble',
-			// 'ubuntu:resolute', // Disabled: repo.vitexsoftware.com has no resolute packages yet (php-mpdf, php-spojenet-ipex-b2b).
+			'ubuntu:resolute',
 ]
 
 String vendor = 'vitexsoftware'
